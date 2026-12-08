@@ -1,0 +1,140 @@
+# คำค้นภาษาอังกฤษ บรรทัดละแบบ ใต้ [ชื่อแบบ]
+# ขึ้นต้นด้วย -  = "ไม่ใช่สิ่งนี้"    ·    หลัง # = หมายเหตุ ไม่ถูกใช้
+# เกณฑ์ความมั่นใจตั้งใน script.py
+
+[bottle_broken_large]     # ขวด: ปากขวดแตก บิ่นเป็นชิ้นใหญ่
+wide gap or large missing section in glass bottle rim
+large jagged fracture edge with dull broken glass surface
+deep missing chunk leaving wide notch on bottle mouth
+large broken glass fragment missing from bottle opening
+bottle mouth with large asymmetric break on circular rim
+- small or minor chip on glass bottle rim
+- intact smooth circular bottle rim without missing glass
+- glare or bright reflection on glass bottle rim
+- dark shadow near rim from overhead camera angle
+- debris or contamination inside bottle without rim damage
+- normal concentric ring pattern of glass bottle mouth
+
+[bottle_broken_small]     # ขวด: ปากขวดบิ่นเล็กน้อย
+small chip or nick on circular glass bottle rim
+tiny matte dull patch on glossy bottle rim
+small sharp irregular broken edge on bottle mouth
+minor glass splinter missing from circular bottle rim
+small localized fracture on smooth glass bottle lip
+- large or wide broken gap on bottle rim
+- fully intact smooth continuous circular bottle rim
+- small dust or dirt resting on bottle rim
+- glare spot or bright reflection on rim glass
+- foreign contamination inside bottle without rim break
+
+[bottle_contamination]    # ขวด: มีสิ่งปนเปื้อนในขวด
+adhesive tape fragment or film inside bottle mouth
+yellow or golden crusty residue inside bottle neck
+foreign particles or debris inside glass bottle opening
+dried liquid residue ring or stain inside bottle
+irregular foreign deposit inside dark bottle opening
+- clean dark glass interior of empty bottle
+- natural amber or dark bottle glass color
+- glare or bright reflection inside bottle mouth
+- broken glass chip or fracture on bottle rim
+- normal concentric ring profile of clean bottle mouth
+
+[hazelnut_crack]          # เฮเซลนัท: เปลือกแตกร้าวเป็นเส้น
+narrow pale crack line running across hazelnut shell
+continuous linear fissure on hazelnut shell without hole
+thin pale fracture line on reddish hazelnut shell
+curved or branching crack mark on hazelnut surface
+elongated surface fracture on hazelnut shell without gap
+- natural vertical ridges on ribbed hazelnut shell
+- natural boundary line around fibrous hazelnut crown
+- dark circular hole or puncture on hazelnut
+- large open shell damage with exposed inner nut
+- flat surface ink stamp or print on hazelnut
+- dark shadow streak on curved hazelnut shell
+
+[hazelnut_cut]            # เฮเซลนัท: เปลือกมีรอยตัด เนื้อในโผล่
+large hazelnut shell section cut open exposing kernel
+wide irregular opening showing pale inner nut surface
+hazelnut with crown cap detached exposing inner nut
+torn or fractured shell edge surrounding large cavity
+major shell damage with exposed light colored kernel
+- small compact circular hole on hazelnut shell
+- narrow linear surface crack without exposed interior
+- normal fibrous brown crown cap of hazelnut
+- flat surface print or smudge without structural cut
+- dark shadow without actual shell opening
+
+[hazelnut_hole]           # เฮเซลนัท: เปลือกมีรูเจาะ
+small dark circular hole penetrating hazelnut shell
+round dark void on hazelnut shell with depth
+compact circular opening with dark shadowed interior
+dark circular bore hole on hazelnut surface
+small round puncture with ragged edge on hazelnut
+- natural dark fibrous hazelnut crown cap
+- dark shadow on hazelnut surface without hole
+- large wide open gap or broken shell
+- narrow linear crack line on hazelnut shell
+- flat ink print or smudge without depth
+- natural stem indentation at hazelnut base
+
+[hazelnut_print]          # เฮเซลนัท: มีรอยหมึกหรือตราบนเปลือก
+flat print stamp or ink smudge on hazelnut
+subtle surface discoloration or matte print patch
+two dimensional ink marking on hazelnut shell
+localized ink residue or stamp mark on shell
+flat non penetrating color mark on hazelnut surface
+- linear crack or fracture on hazelnut shell
+- dark circular hole penetrating hazelnut shell
+- large cut or broken shell exposing kernel
+- natural color variation from curved hazelnut shell
+- fibrous brown cap at top of hazelnut
+- shadow on hazelnut shell from lighting
+
+[metal_nut_bent]          # น็อตโลหะ: ขาน็อตงอหรือบิดเบี้ยว
+metal nut with bent prong deviating from flat plane
+metal wing nut with prong tilted out of plane
+folded or crushed metal prong corner with deep dark shadow void
+metal wing nut with uneven asymmetric prong height
+deformed metal nut with warped non planar geometry
+- flat metal nut rotated in plane symmetrically
+- upside down flipped nut with flat shape
+- flat matte grey surface scrape on intact metal nut
+- surface discoloration or stain on flat nut
+- lens distortion making flat nut appear tilted
+
+[metal_nut_color]         # น็อตโลหะ: สีผิวน็อตผิดปกติ
+reddish brown rust or orange oxidation on metal nut
+iridescent heat discoloration mark on metal nut
+localized chemical stain patch on metal nut surface
+abnormal surface discoloration patch on grey metal nut
+coating failure or stained patch on metal nut
+- uniform metallic finish of manufactured metal nut
+- lighting gradient or shadow on nut surface
+- specular highlight or glare on metal nut
+- scratch groove or abrasion mark on nut
+- flipped metal nut showing normal underside finish
+
+[metal_nut_flip]          # น็อตโลหะ: น็อตวางคว่ำผิดด้าน (กรอบคลุมทั้งชิ้น)
+metal wing nut placed upside down showing reverse bottom
+inverted metal nut with flatter bottom profile
+overturned metal nut with different bottom ring pattern
+flipped metal nut presenting reverse underside surface
+inverted four pronged nut showing bottom face texture
+- correctly oriented metal nut rotated in plane
+- metal nut with bent prong in correct orientation
+- surface scratch on top face of metal nut
+- surface discoloration on top face of metal nut
+- normal top face concentric rings of metal nut
+
+[metal_nut_scratch]       # น็อตโลหะ: รอยขีดข่วนบนผิวน็อต
+straight flat matte grey scraped band cutting across metal nut
+shallow diagonal or horizontal planed metal scratch strip
+dull taupe or grey abraded band with fine linear striations
+thin criss crossing straight scratch lines on metal nut
+dark rough scored linear scratch across metal nut surface
+- curved concentric circular arcs on undamaged nut flange
+- bright beveled prong corner edge and natural notch shadow
+- specular highlight or bright light reflection on curved metal
+- reddish rust oxidation or iridescent heat stain patch
+- physically bent folded or twisted prong with deep shadow void
+- flipped nut showing bottom reverse face texture
